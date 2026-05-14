@@ -1,0 +1,13 @@
+bank,period,notes,total_assets,govt_securities,loans,customer_deposits,equity
+FDH Bank,FY2024,,1241.096,460.298,211.325,882.518,97.407
+FDH Bank,FY2025,FY2025 consolidated includes Ecobank Mozambique (acquired Sept 2025).,1635.509,685.798,349.223,1125.008,249.066
+NBM,FY2024,,1730.205,628.542,467.783,1328.427,270.674
+NBM,FY2025,,2494.799,836.329,614.615,1908.502,413.633
+Standard Bank,FY2024,Financial investments line used as govt securities proxy.,1332.645,394.899,378.343,928.034,259.785
+Standard Bank,FY2025,Financial investments line used as govt securities proxy.,1937.253,642.788,496.182,1320.235,348.741
+NBS Bank,FY2023,,657.716,282.315,153.816,538.527,50.023
+NBS Bank,FY2024,,1192.844,592.119,234.942,726.734,112.095
+NBS Bank,FY2025,FY2025: total assets/deposits/loans from narrative text. Govt securities estimated.,1539.0,769.0,349.93,1040.0,221.261
+Centenary Bank,FY2023,,122.802,29.583,54.204,90.418,11.098
+Centenary Bank,FY2024,,168.066,61.2,58.443,135.199,20.599
+Centenary Bank,FY2025,,245.485,141.167,56.777,209.689,25.736

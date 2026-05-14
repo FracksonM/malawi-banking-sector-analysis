@@ -1,0 +1,9 @@
+type,bank,year,current,needed,source
+bank_financials,Centenary Bank,2019,UNKNOWN,Full P&L and balance sheet,https://centenarybank.mw (not MSE-listed)
+bank_financials,Centenary Bank,2020,UNKNOWN,Full P&L and balance sheet,https://centenarybank.mw (not MSE-listed)
+bank_financials,Centenary Bank,2021,UNKNOWN,Full P&L and balance sheet,https://centenarybank.mw (not MSE-listed)
+macro_series,SECTOR,0,tbill_91d 2019-2023,Historical quarterly T-bill auction rates,RBM website: rbm.mw/FinancialMarkets/TreasuryBills or RBM Annual Reports
+macro_series,SECTOR,0,domestic_debt_stock,Annual domestic debt outstanding (MK bn),Ministry of Finance budget documents / RBM Annual Report
+macro_series,SECTOR,0,bank_sector_sec_holdings,Total commercial bank holdings of govt paper,RBM Financial Stability Report (annual)
+macro_series,SECTOR,0,gdp_nominal 2024-2025,Actual GDP - World Bank not yet published,NSO Malawi national accounts / IMF Article IV
+macro_series,SECTOR,0,inflation_2025,Full-year CPI 2025,NSO Malawi: nsomalawi.mw

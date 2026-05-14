@@ -1,0 +1,42 @@
+# Raw source data (PDFs, scanned documents — too large for GitHub)
+data/raw/
+
+# Compiled Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# Virtual environments
+venv/
+env/
+.env
+*.egg-info/
+dist/
+build/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Word/Excel temp files
+~$*.docx
+~$*.xlsx
+~$*.pptx
+
+# Node (used for document generation scripts)
+node_modules/
+docx_build/
+
+# Outputs — keep PNGs and CSVs, exclude generated docs
+outputs/*.docx
+outputs/*.xlsx
+
+# Banking malawi folder — keep PNGs, exclude generated docs and temp files
+banking malawi/*.docx
+banking malawi/~$*
+banking malawi/hmm_regime_sequence.csv
